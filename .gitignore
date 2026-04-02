@@ -3,4 +3,8 @@ runs/
 train_labels/
 val_labels/
 __pycache__/
+train2017/
+val2017/
+annotations/
+
 *.pyc
