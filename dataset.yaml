@@ -1,0 +1,11 @@
+path: F:/coco  # 数据根目录
+
+train: train2017
+val: val2017
+
+names:
+  0: bicycle
+  1: car
+  2: motorcycle
+  3: bus
+  4: truck
