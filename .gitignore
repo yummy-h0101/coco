@@ -1,0 +1,6 @@
+# 忽略训练结果文件夹
+runs/
+train_labels/
+val_labels/
+__pycache__/
+*.pyc
